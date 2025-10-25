@@ -1,0 +1,59 @@
+#############################################################
+#                                                           #
+#      Required Libraries for the ReFoodLink MERN App       #
+#                                                           #
+#############################################################
+
+
+### Server (Backend) Dependencies (package.json) ###
+
+These libraries are installed in your `ReFoodLink/server` directory.
+
+---
+# Core Dependencies
+---
+@google/generative-ai:  For connecting to the Google Gemini API for AI features.
+bcryptjs:               For securely hashing user passwords before saving to the database.
+cors:                   Middleware to enable Cross-Origin Resource Sharing (allows frontend to talk to backend).
+dotenv:                 Loads environment variables from a .env file into process.env.
+express:                The core web server framework for Node.js.
+jsonwebtoken:           For creating and verifying JSON Web Tokens (JWT) for user authentication.
+mongoose:               An Object Data Modeling (ODM) library for MongoDB and Node.js.
+multer:                 Middleware for handling multipart/form-data, used for file and image uploads.
+
+# To install all server dependencies in one command:
+npm install @google/generative-ai bcryptjs cors dotenv express jsonwebtoken mongoose multer
+
+
+---------------------------------------------------------------------------------------------------------
+
+
+### Client (Frontend) Dependencies (package.json) ###
+
+These libraries are installed in your `ReFoodLink/client` directory.
+
+---
+# Core Dependencies
+---
+axios:                  A promise-based HTTP client for making requests to the backend API.
+chart.js:               The core library for creating responsive and interactive charts.
+jwt-decode:             A small library to decode JWTs on the client-side to access payload data (like user role).
+react:                  The core library for building the user interface.
+react-chartjs-2:        React components that act as a wrapper for Chart.js.
+react-dom:              Serves as the entry point to the DOM and server renderers for React.
+react-icons:            Provides a huge library of popular icons as React components.
+react-router-dom:       Handles client-side routing and navigation within the React application.
+
+# To install all client dependencies in one command:
+npm install axios chart.js jwt-decode react-chartjs-2 react-icons react-router-dom
+
+
+---
+# Development Dependencies (for tooling and styling)
+---
+autoprefixer:           A PostCSS plugin to parse CSS and add vendor prefixes to CSS rules. (Peer dependency for Tailwind)
+postcss:                A tool for transforming CSS with JavaScript plugins. (Peer dependency for Tailwind)
+tailwindcss:            A utility-first CSS framework for rapidly building custom user interfaces.
+
+# To install all client development dependencies in one command:
+npm install -D autoprefixer postcss tailwindcss
